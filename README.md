@@ -2,7 +2,7 @@
 
 <!-- ═══════════════════ TYPING HEADER ═══════════════════ -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=800&color=70A5FD&center=true&vCenter=true&width=900&height=45&lines=15%2B+Years+in+Data+Management+%7C+ex-FICO+%7C+Bengaluru%2C+India;DAMA+CDMP+Certified+%E2%80%94+Fundamentals+88%25+%7C+DQ+88%25+%7C+DG+83%25;95%25+Incident+Reduction+in+3+Months+%E2%80%94+Detect+Resolve+Prevent;Protected+232M%2B+Records+%7C+50%2B+Clients+%7C+%2410M%2B+ARR+Supported;%242M%2B+Annual+Savings+%7C+70%25+Faster+Onboarding;ETL+%7C+ELT+%7C+Metadata+%7C+DQ+%7C+Data+Governance;AI-Assisted+Builder+%E2%80%94+AI+Governance+Apps+with+Lovable+%26+Claude" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=800&color=70A5FD&center=true&vCenter=true&width=900&height=45&lines=16%2B+Years+in+Data+Management+%7C+ex-FICO+%7C+Bengaluru%2C+India;DAMA+CDMP+Master+%E2%80%94+Fundamentals+88%25+%7C+DQ+88%25+%7C+DG+83%25;95%25+Incident+Reduction+in+3+Months+%E2%80%94+Detect+Resolve+Prevent;Protected+232M%2B+Records+%7C+50%2B+Clients+%7C+%2410M%2B+ARR+Growth;%242M%2B+Annual+Savings+%7C+Onboarding+4+Weeks+%E2%86%92+2-3+Days;ETL+%7C+ELT+%7C+Metadata+%7C+DQ+%7C+Data+Governance;AI-Assisted+Builder+%E2%80%94+AI+Governance+Apps+with+Lovable+%26+Claude" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -10,13 +10,13 @@
 <!-- ═══════════════════ IMPACT METRICS ROW ═══════════════════ -->
 <div align="center">
 
-![](https://img.shields.io/badge/Experience-15%2B_Years-70A5FD?style=for-the-badge&logoColor=white)
+![](https://img.shields.io/badge/Experience-16%2B_Years-70A5FD?style=for-the-badge&logoColor=white)
 ![](https://img.shields.io/badge/Incident_Reduction-95%25_in_3_Months-BF91F3?style=for-the-badge&logoColor=white)
 ![](https://img.shields.io/badge/Records_Protected-232M%2B-38BDAE?style=for-the-badge&logoColor=white)
 ![](https://img.shields.io/badge/Annual_Savings-%242M%2B-F5A623?style=for-the-badge&logoColor=white)
 ![](https://img.shields.io/badge/ARR_Supported-%2410M%2B-70A5FD?style=for-the-badge&logoColor=white)
 ![](https://img.shields.io/badge/Enterprise_Clients-50%2B-BF91F3?style=for-the-badge&logoColor=white)
-![](https://img.shields.io/badge/Onboarding_Speed-70%25_Faster-38BDAE?style=for-the-badge&logoColor=white)
+![](https://img.shields.io/badge/Onboarding-4_Weeks_%E2%86%92_2--3_Days-38BDAE?style=for-the-badge&logoColor=white)
 
 </div>
 
@@ -30,7 +30,8 @@
 ```python
 class RamachandranBalasubrahmanian:
     """
-    Data Management Leader · DAMA CDMP Practitioner
+    Data & AI Governance Leader · DAMA CDMP Master
+    · Officer of Education, DAMA India Bengaluru Chapter
     · AI-Assisted Builder · ex-FICO · Bengaluru 🇮🇳
     """
 
@@ -80,10 +81,10 @@ class RamachandranBalasubrahmanian:
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramachandran-balasubrahmanian/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-70A5FD?style=flat-square&logo=vercel&logoColor=white)](https://ram-portfolio-amber.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-70A5FD?style=flat-square&logo=vercel&logoColor=white)](https://www.ram-bala.com)
 [![Live App](https://img.shields.io/badge/Live_App-Pipeline_Pulse-FF6C2F?style=flat-square&logoColor=white)](https://pipeline-pulse-79.lovable.app/)
-[![Resume](https://img.shields.io/badge/Resume-Download-BF91F3?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://ram-portfolio-amber.vercel.app/assets/resume.pdf)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ramachandran.balasubrahmanian@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-Download-BF91F3?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://www.ram-bala.com/assets/resume.pdf)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ram@ram-bala.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/919972657810)
 
 </div>
@@ -340,17 +341,17 @@ class RamachandranBalasubrahmanian:
 ## 💼 Work Experience
 
 <details>
-<summary><strong>🏢 Fair Isaac Corporation (FICO)</strong> — Senior Manager, AI Data Operations & Governance &nbsp;|&nbsp; Jun 2022 – Mar 2025 &nbsp;|&nbsp; Bengaluru, India</summary>
+<summary><strong>🏢 Fair Isaac Corporation (FICO)</strong> — Senior Manager, Data Management, Enterprise Data Platform &nbsp;|&nbsp; Jun 2022 – Sep 2024 (then Senior Engineer to Mar 2025) &nbsp;|&nbsp; Bengaluru, India</summary>
 
 <br/>
 
 > ![Microsoft Purview](https://img.shields.io/badge/Microsoft_Purview-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Collibra](https://img.shields.io/badge/Collibra-FF6C2F?style=flat-square&logoColor=white) ![ServiceNow](https://img.shields.io/badge/ServiceNow-81B5A1?style=flat-square&logo=servicenow&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![GDPR](https://img.shields.io/badge/GDPR-003366?style=flat-square&logoColor=white) ![HIPAA](https://img.shields.io/badge/HIPAA-DC143C?style=flat-square&logoColor=white) ![RAG](https://img.shields.io/badge/GenAI_RAG-BF91F3?style=flat-square&logoColor=white)
 
-- 🏛️ **Led enterprise DG** across 11 direct reports, 7 Agile teams, and 25+ engineers (India, Canada, US) — ownership checkpoints, stewardship reviews, quality gates, and escalation paths aligned to DAMA DMBOK.
+- 🏛️ **Led a 25+ member team with 11 direct reports** (India, Canada, US) and a wider cross-functional group of 50+ — ownership checkpoints, stewardship reviews, quality gates, and escalation paths aligned to DAMA DMBOK.
 - 🤖 **Piloted GenAI & RAG workflows** using Microsoft Purview and Collibra to accelerate metadata search, lineage discovery, and audit evidence retrieval during compliance cycles.
-- ⚡ **95% incident reduction in 3 months** via Detect-Resolve-Prevent DataOps model; downstream escalations reduced by 45%; ServiceNow-linked RCA evidence for every incident.
-- 🔒 **Protected 232M+ sensitive records** across 50+ enterprise clients — PII classification, masking, access governance; GDPR, HIPAA, SOX, SOC 2 audit-ready.
-- 💰 **$2M+ annual savings** through data control automation and standardised ingestion checks; client onboarding reduced by **70%**; $10M+ ARR supported.
+- ⚡ **95% fewer production incidents in 3 months** (about 130 → under 10 per quarter) and MTTR from 50–100 h to 4–20 h via the Detect → Resolve → Prevent → Govern → Scale model; ServiceNow-tracked RCA for every incident.
+- 🔒 **Protected 232M+ regulated records** per extraction at 10,000 TPS for 50+ global clients — PII classification, masking, access governance; GDPR, HIPAA, SOX, SOC 2 audit-ready.
+- 💰 **$2M+ annual savings** through the Defect Review Board, incident reduction and ServiceNow automation; onboarding **4 weeks → 2–3 days**; **$10M+ ARR growth**; Apache Hop migration saving an estimated **$3–5M a year** in licence fees.
 
 </details>
 
@@ -369,7 +370,7 @@ class RamachandranBalasubrahmanian:
 </details>
 
 <details>
-<summary><strong>🏢 Fair Isaac Corporation (FICO)</strong> — Associate Manager / Lead, Data Operations & Ingestion Quality &nbsp;|&nbsp; Oct 2016 – Dec 2018 &nbsp;|&nbsp; Bengaluru, India</summary>
+<summary><strong>🏢 Fair Isaac Corporation (FICO)</strong> — Lead / Associate Manager, Data Management Platform &nbsp;|&nbsp; Oct 2016 – Dec 2018 &nbsp;|&nbsp; Bengaluru, India</summary>
 
 <br/>
 
@@ -377,7 +378,7 @@ class RamachandranBalasubrahmanian:
 
 - 🔄 **COBOL-to-JSON transformation** for 3,500-column datasets, 25–35 GB files, 5M records within a **2-hour SLA** — enterprise-grade ingestion pipelines with full reconciliation.
 - 🛡️ **Pioneered PII classification and masking** across 100+ JSON data paths — the data protection foundation later scaled to 232M+ regulated records.
-- 💼 **$5M in new ARR** within six months through 6+ enterprise client acquisition support — technical reviews and RFP contributions.
+- 💼 **Supported new enterprise client wins** by leading technical reviews, RFP inputs and client demonstrations.
 
 </details>
 
@@ -418,7 +419,7 @@ class RamachandranBalasubrahmanian:
 | [🤖 AI Data Governance & PII Masking](https://github.com/ramachandranbalasubrahmanian-svg/AI-DataGovernance-DataMasking) | `Gemini 1.5` `Python` `SHA-256/512` `Purview` | Privacy-by-design prototype · implements the PII controls behind 232M+ records protected at FICO |
 | [📋 Data Operations Playbook](https://github.com/ramachandranbalasubrahmanian-svg/data-operations-playbook) | `DAMA DMBOK` `ServiceNow` `DataOps` `RCA` | DMBOK-aligned reliability · Detect-Resolve-Prevent · Incident management · Ownership model |
 | [🔁 Data Pipelines](https://github.com/ramachandranbalasubrahmanian-svg/Data-Pipelines) | `Python` `AWS` `ETL/ELT` `Observability` | Pipeline patterns · Metering · Audit trails · Data movement · Platform observability |
-| [📐 Metadata-Driven DQ Framework](https://ram-portfolio-amber.vercel.app) | `AWS Athena` `Python/Boto3` `MDM` `Golden Records` | Onboarding **3–4 weeks → 1–2 days** · 90%+ duplicate reduction · $5M+ savings potential |
+| [📐 Metadata-Driven DQ Framework](https://www.ram-bala.com/#case-studies) | `AWS Athena` `Python/Boto3` `MDM` `Golden Records` | Onboarding **4 weeks → 2–3 days** with reusable metadata-driven rules, no custom rework per client |
 
 </div>
 
@@ -435,18 +436,16 @@ class RamachandranBalasubrahmanian:
 
 ---
 
-<!-- ═══════════════════ BEST-FIT ROLES ═══════════════════ -->
-## 🎯 Best-Fit Roles
+<!-- ═══════════════════ COMMUNITY ═══════════════════ -->
+## 🏛️ Community Leadership
 
 <div align="center">
 
-| 🥇 Primary Fit | 🥈 Secondary Fit |
-|:---------------|:-----------------|
-| Director / Head of Data Governance | Analytics Platform Leader |
-| Director / Head of DataOps | Data Engineering Manager |
-| Senior Manager / Director — Data Platform | CDO Office / Data Strategy Lead |
-| Data Reliability Engineering Leader | Data Management |
-| AI Governance & Controls Leader | Data Integration & ETL/ELT Lead |
+| Role | Details |
+|:-----|:--------|
+| **Officer of Education, DAMA India Bengaluru Chapter** | Since Oct 2026 · helps plan and deliver the chapter's educational programmes, webinars and workshops |
+| **Chapter website & membership portal** | Led the creation of [damabengaluru.org](https://www.damabengaluru.org/) · inaugurated on 19 Dec 2026 by DAMA International President Peter Aiken |
+| **CDMP trainer & mentor** | Fundamentals, Data Governance and Data Quality · Practitioner and Master tracks |
 
 </div>
 
@@ -461,7 +460,8 @@ class RamachandranBalasubrahmanian:
 |:----|:------------|:--------|
 | 🏆 | **DAMA CDMP — Data Management Fundamentals** | Score: **88%** |
 | 🏆 | **DAMA CDMP — Data Governance** | Score: **83%** |
-| 🏆 | **DAMA CDMP — Data Quality** | Score: **88%** · Master Level Approval In Progress |
+| 🏆 | **DAMA CDMP — Data Quality** | Score: **88%** |
+| 🏆 | **DAMA CDMP Master** | Certified **Sep 2026** · Credential #21979773 · [Verify](https://eu.credential.net/4a794956-acbf-4e4c-bdfa-0507c563027c) |
 | 🤖 | **Anthropic AI Suite** | Claude 101 · Claude Code 101 · Intro to Cowork · Intro to MCP |
 | 🎨 | **AI-Assisted Builder** | Live AI governance app built on Lovable.app |
 | 🎓 | Data Integration · ETL/ELT · Metadata · DQ · DG — multiple enterprise clients |
@@ -472,7 +472,7 @@ class RamachandranBalasubrahmanian:
 | ⚡ | **95% Incident Reduction** | Detect-Resolve-Prevent DataOps model in 3 months |
 | 🔒 | **232M+ Records Protected** | PII classification, masking, and access governance |
 | 💰 | **$2M+ Annual Savings** | Data control automation and standardised ingestion |
-| 🚀 | **70% Faster Client Onboarding** | 3–4 weeks → 1–2 days via metadata-driven DQ |
+| 🚀 | **Client Onboarding: 4 Weeks → 2–3 Days** | Reusable metadata-driven DQ rules, no custom rework per client |
 | 🌐 | **50+ Enterprise Clients** | 150+ projects/platforms across regulated BFSI environments |
 | 💵 | **$10M+ ARR Supported** | Enterprise data platform and client delivery work |
 
@@ -512,13 +512,13 @@ class RamachandranBalasubrahmanian:
 ## 📬 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ramachandran_B-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramachandran-balasubrahmanian/)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ramachandran.balasubrahmanian@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ram@ram-bala.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat_Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919972657810)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ram--portfolio--amber.vercel.app-70A5FD?style=for-the-badge&logo=vercel&logoColor=white)](https://ram-portfolio-amber.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ram--bala.com-70A5FD?style=for-the-badge&logo=vercel&logoColor=white)](https://www.ram-bala.com)
 [![Live App](https://img.shields.io/badge/🌟_Live_App-Pipeline_Pulse_AI_Governance-FF6C2F?style=for-the-badge&logoColor=white)](https://pipeline-pulse-79.lovable.app/)
-[![One-Pager](https://img.shields.io/badge/One--Pager-Download_PDF-38BDAE?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://ram-portfolio-amber.vercel.app/assets/one-pager.pdf)
-[![Resume](https://img.shields.io/badge/Resume-Download_PDF-BF91F3?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://ram-portfolio-amber.vercel.app/assets/resume.pdf)
+[![One-Pager](https://img.shields.io/badge/Executive_Summary-Download_PDF-38BDAE?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://www.ram-bala.com/assets/Ram-Bala-Executive-Summary.pdf)
+[![Resume](https://img.shields.io/badge/Resume-Download_PDF-BF91F3?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://www.ram-bala.com/assets/resume.pdf)
 
 <br/>
 
